@@ -19,9 +19,15 @@ conda-env/
 # Local VS Code settings
 .vscode/
 
-# Glacier and soil datasets
-glacier/data/*
-soil/data/*
+# Ignore dataset contents but preserve directory placeholders
+glacier/data/**
+soil/data/**
+
+!glacier/data/**/
+!soil/data/**/
+
+!glacier/data/**/.gitkeep
+!soil/data/**/.gitkeep
 
 # Operating system files
 .DS_Store
