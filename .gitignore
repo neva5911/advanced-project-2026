@@ -23,7 +23,5 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Soil datasets
-soil/data/**
-!soil/data/**/
-!soil/data/**/.gitkeep
+# Personal study guides (not shared)
+public/
