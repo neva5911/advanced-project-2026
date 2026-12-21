@@ -16,7 +16,7 @@ This is a **susceptibility** analysis. It shows **where** landslides are more li
 | Mapped landslides (ICIMOD inventory) | 1,434 |
 | Landslides after the 2015 Gorkha earthquake | 85% |
 
-Each point has terrain (NASADEM), rainfall (CHIRPS), land cover (ESA WorldCover), soil properties at 0–5 cm and 30–60 cm (SoilGrids) and a landslide label (ICIMOD). Data were extracted using Google Earth Engine and combined for this project. The full references are in [README.md](README.md).
+Each point has terrain (NASADEM), rainfall (CHIRPS), land cover (ESA WorldCover), soil properties at 0–5 cm and 30–60 cm (SoilGrids) and a landslide label (ICIMOD). Data were extracted using Google Earth Engine and combined for this project. The full references are in the [project README](../README.md).
 
 ### Data Cleaning
 
